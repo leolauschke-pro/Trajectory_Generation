@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Environments
+.venv/
+
+# Tests and linting
+.pytest_cache/
+.ruff_cache/
+
+# Generated outputs
+outputs/*
+!outputs/.gitkeep
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,27 @@
+[project]
+name = "trajectory-generation"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "PafLauschke", email = "leo.lauschke@creatis.insa-lyon.fr" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.4",
+    "scipy>=1.18.1",
+    "torch>=2.15.0",
+    "torchvision>=0.29.2",
+    "tqdm>=4.66.5",
+]
+
+[project.scripts]
+trajectory-generation = "trajectory_generation:main"
+
+[[tool.uv.index]]
+url = "https://download.pytorch.org/whl/cu132"
+
+[build-system]
+requires = ["uv_build>=0.13.5,<0.14.0"]
+build-backend = "uv_build"
